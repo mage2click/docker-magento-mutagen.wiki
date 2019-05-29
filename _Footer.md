@@ -1,1 +1,1 @@
-tmp footer
+_Copyright (c) 2019 Mage2click_
