@@ -1,5 +1,3 @@
-## Docker Hub
-
 View Dockerfiles:
 
 - [mage2click/magento-nginx (Docker Hub)](https://hub.docker.com/r/mage2click/magento-nginx/)
